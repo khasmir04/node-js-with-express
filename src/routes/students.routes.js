@@ -5,7 +5,8 @@ const studentsRouter = express.Router()
 studentsRouter.use(express.json())
 
 studentsRouter.get('/', (req, res) => {
-  res.status(200).send(mock.students)
+  const student = mock.students[1]
+  res.render('index', { student })
 })
 
 studentsRouter.get('/:id', (req, res) => {

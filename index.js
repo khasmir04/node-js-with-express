@@ -3,6 +3,8 @@ const app = express()
 
 const studentsRouter = require('./src/routes/students.routes')
 
+app.set('view engine', 'ejs')
+
 app.get('/', function (req, res) {
   res.status(200).send('Nothing to see here.')
 })
